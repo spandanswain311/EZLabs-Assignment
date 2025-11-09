@@ -1,0 +1,339 @@
+.contact-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fef5f0 0%, #fff5eb 100%);
+  padding: 60px 20px;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+/* Decorative Mandala Patterns */
+.mandala-decoration {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.mandala-left {
+  top: 50%;
+  left: -100px;
+  transform: translateY(-50%);
+  background: radial-gradient(circle, transparent 30%, #ff6b35 31%, transparent 32%),
+              radial-gradient(circle, transparent 45%, #ff6b35 46%, transparent 47%),
+              radial-gradient(circle, transparent 60%, #ff6b35 61%, transparent 62%);
+  background-size: 100% 100%;
+  border-radius: 50%;
+}
+
+.mandala-right {
+  top: 0;
+  right: -150px;
+  background: radial-gradient(circle, transparent 35%, #ff8c61 36%, transparent 37%),
+              radial-gradient(circle, transparent 50%, #ff8c61 51%, transparent 52%),
+              radial-gradient(circle, transparent 65%, #ff8c61 66%, transparent 67%);
+  background-size: 100% 100%;
+  border-radius: 50%;
+}
+
+.mandala-right::before,
+.mandala-left::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    from 0deg,
+    transparent 0deg 5deg,
+    #ff6b35 5deg 6deg
+  );
+  opacity: 0.3;
+}
+
+/* Container */
+.contact-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* Left Section */
+.contact-left {
+  padding: 40px;
+}
+
+.brand-title {
+  font-size: 48px;
+  font-weight: 300;
+  margin-bottom: 60px;
+  color: #2d2d2d;
+}
+
+.brand-v {
+  color: #ff6b35;
+  font-weight: 600;
+}
+
+.intro-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  border: 3px solid #ffd4a3;
+  position: relative;
+}
+
+.message-icons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  position: absolute;
+  top: -25px;
+  left: 40px;
+}
+
+.icon-bubble {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  animation: float 3s ease-in-out infinite;
+}
+
+.whatsapp {
+  background: #25d366;
+  animation-delay: 0s;
+}
+
+.phone {
+  background: #ffeb3b;
+  animation-delay: 0.5s;
+}
+
+.email {
+  background: #ff6b35;
+  animation-delay: 1s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.intro-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.intro-text.highlight {
+  color: #ff6b35;
+  font-weight: 600;
+  border-left: 4px solid #ff6b35;
+  padding-left: 20px;
+  margin-top: 30px;
+}
+
+.founder-badge {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.founder-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.founder-name {
+  font-weight: 600;
+  color: #2d2d2d;
+}
+
+/* Right Section - Form Card */
+.contact-right {
+  padding: 40px;
+}
+
+.form-card {
+  background: white;
+  border-radius: 20px;
+  padding: 50px 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.form-title {
+  font-size: 36px;
+  font-weight: 600;
+  color: #2d2d2d;
+  margin-bottom: 10px;
+}
+
+.form-subtitle {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 40px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 16px 20px;
+  border: 2px solid #e8e8e8;
+  border-radius: 12px;
+  font-size: 15px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  background: #fafafa;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #ff6b35;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(255, 107, 53, 0.1);
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c61 100%);
+  color: white;
+  border: none;
+  padding: 16px 40px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(255, 107, 53, 0.3);
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(255, 107, 53, 0.4);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+.contact-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+  padding-top: 30px;
+  border-top: 2px solid #f0f0f0;
+  font-size: 14px;
+}
+
+.contact-info a {
+  color: #ff6b35;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+  color: #ff8c61;
+  text-decoration: underline;
+}
+
+.divider {
+  color: #ccc;
+}
+
+.name-badge {
+  position: absolute;
+  bottom: -15px;
+  right: 40px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .mandala-left,
+  .mandala-right {
+    width: 300px;
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 40px 15px;
+  }
+
+  .brand-title {
+    font-size: 36px;
+  }
+
+  .form-title {
+    font-size: 28px;
+  }
+
+  .intro-card,
+  .form-card {
+    padding: 30px 25px;
+  }
+
+  .message-icons {
+    position: static;
+    margin-bottom: 25px;
+  }
+
+  .mandala-left,
+  .mandala-right {
+    display: none;
+  }
+}

@@ -1,0 +1,87 @@
+.portfolio-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: #fff;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Optional top camera sketch */
+.top-camera {
+  width: 100%;
+  height: 80px;
+  background: url('/path/to/top-camera.png') no-repeat center top;
+  background-size: contain;
+  margin-bottom: 20px;
+}
+
+/* Film frame */
+.film-frame {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.film-strip {
+  position: relative;
+  border: 8px solid #ddd;
+  border-style: double;
+  background: #f8f8f8;
+  padding: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.film-image {
+  width: 350px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: red;
+  font-size: 50px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.play-button:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+/* Text Section */
+.portfolio-text {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.portfolio-text h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #222;
+}
+
+.portfolio-text p {
+  color: #666;
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+/* Bottom design */
+.bottom-design {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 80px;
+  background: url('/path/to/bottom-design.png') no-repeat center bottom;
+  background-size: contain;
+}

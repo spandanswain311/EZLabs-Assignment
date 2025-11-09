@@ -1,0 +1,102 @@
+.about-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 80px 100px;
+  background-color: #fffdf9;
+  position: relative;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* -------- LEFT SIDE (STATS) -------- */
+.stats-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stat-card {
+  background: #f5f0e6;
+  border-radius: 6px;
+  padding: 25px 40px;
+  width: 180px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transform: rotate(-2deg);
+  transition: 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: rotate(0deg) scale(1.05);
+}
+
+.stat-card h2 {
+  font-size: 32px;
+  font-weight: 600;
+  color: #2e2e2e;
+}
+
+.stat-card p {
+  font-size: 15px;
+  color: #555;
+  margin-top: 5px;
+}
+
+.highlight {
+  background: #faf3d8;
+  border: 2px solid #e4c857;
+}
+
+/* -------- RIGHT SIDE (TEXT) -------- */
+.text-section {
+  max-width: 600px;
+  margin-left: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.description {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* -------- QUOTE BOX (EVERY PROJECT...) -------- */
+.quote-box {
+  border: 2px solid #e0c55d;
+  padding: 25px 30px;
+  border-radius: 4px;
+  background-color: #fffaf1;
+  font-family: "Dancing Script", cursive;
+  font-size: 20px;
+  color: #444;
+  margin-top: 20px;
+  align-self: flex-end; /* pushes it visually to the right */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.highlight-text {
+  font-weight: 600;
+  color: #2e2e2e;
+}
+
+/* -------- BOTTOM ART -------- */
+.bottom-art {
+  position: absolute;
+  bottom: 0;
+  left: 50px;
+  width: 300px;
+  height: 180px;
+  background: url('/path/to/your-bottom-art.png') no-repeat;
+  background-size: contain;
+  opacity: 0.8;
+}

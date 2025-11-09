@@ -1,0 +1,258 @@
+.services-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fef5f0 0%, #fff5eb 100%);
+  padding: 60px 20px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Header with VFilms branding */
+.services-header {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.brand-title {
+  font-size: 32px;
+  font-weight: 300;
+  color: #2d2d2d;
+}
+
+.brand-v {
+  color: #ff6b35;
+  font-weight: 600;
+}
+
+.menu-icon {
+  font-size: 28px;
+  color: #2d2d2d;
+  cursor: pointer;
+}
+
+/* Main title and underline */
+.services-title-container {
+  text-align: center;
+  margin: 80px 0 60px;
+}
+
+.services-title {
+  font-size: 32px;
+  font-weight: 400;
+  color: #2d2d2d;
+  margin-bottom: 15px;
+  font-family: 'Georgia', serif;
+}
+
+.title-underline {
+  width: 300px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #4a5f8f, transparent);
+  margin: 0 auto;
+  position: relative;
+}
+
+.title-underline::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 150px;
+  height: 7px;
+  background: #4a5f8f;
+  border-radius: 10px;
+}
+
+/* Polaroid cards container */
+.services-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  padding: 0 40px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Individual polaroid card */
+.service-card {
+  background: white;
+  padding: 15px 15px 50px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  border-radius: 3px;
+  position: relative;
+  transition: all 0.4s ease;
+  max-width: 280px;
+}
+
+/* Rotation effects for polaroids */
+.service-card:nth-child(1) {
+  transform: rotate(-5deg) translateY(20px);
+}
+
+.service-card:nth-child(2) {
+  transform: rotate(2deg) translateY(-10px);
+}
+
+.service-card:nth-child(3) {
+  transform: rotate(-3deg) translateY(15px);
+}
+
+.service-card:hover {
+  transform: rotate(0deg) translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+  z-index: 10;
+}
+
+/* Tape effect on top of polaroids */
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+  width: 120px;
+  height: 35px;
+  background: rgba(222, 215, 195, 0.6);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-left: 1px solid rgba(200, 190, 170, 0.3);
+  border-right: 1px solid rgba(200, 190, 170, 0.3);
+}
+
+.service-card:nth-child(2)::before {
+  transform: translateX(-50%) rotate(3deg);
+}
+
+.service-card:nth-child(3)::before {
+  transform: translateX(-50%) rotate(-4deg);
+}
+
+/* Image inside polaroid */
+.service-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 20px;
+}
+
+/* Text below image */
+.service-heading {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 400;
+  color: #2d2d2d;
+  text-transform: capitalize;
+  font-family: 'Georgia', serif;
+  font-style: italic;
+}
+
+/* Decorative mandala border at bottom */
+.mandala-border {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent,
+    transparent 30px,
+    #ffb8a0 30px,
+    #ffb8a0 32px
+  );
+  opacity: 0.4;
+}
+
+.mandala-border::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: 
+    radial-gradient(circle at 50px 30px, transparent 8px, #ffb8a0 8px, #ffb8a0 10px, transparent 10px),
+    radial-gradient(circle at 150px 30px, transparent 8px, #ffb8a0 8px, #ffb8a0 10px, transparent 10px),
+    radial-gradient(circle at 250px 30px, transparent 8px, #ffb8a0 8px, #ffb8a0 10px, transparent 10px);
+  background-size: 200px 60px;
+  background-repeat: repeat-x;
+  opacity: 0.6;
+}
+
+/* Decorative circles in mandala pattern */
+.mandala-pattern {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background-image: 
+    radial-gradient(circle, #ffb8a0 2px, transparent 2px),
+    radial-gradient(circle, #ffb8a0 3px, transparent 3px);
+  background-size: 40px 40px, 80px 80px;
+  background-position: 0 80px, 20px 60px;
+  opacity: 0.3;
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .services-container {
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+
+  .service-card {
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .service-card {
+    max-width: 300px;
+  }
+
+  .service-card:nth-child(1),
+  .service-card:nth-child(2),
+  .service-card:nth-child(3) {
+    transform: rotate(0deg);
+  }
+
+  .service-card:hover {
+    transform: translateY(-10px) scale(1.05);
+  }
+
+  .services-title {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-header {
+    padding: 20px;
+  }
+
+  .brand-title {
+    font-size: 24px;
+  }
+
+  .services-title-container {
+    margin: 40px 0 40px;
+  }
+
+  .service-image {
+    height: 250px;
+  }
+}
